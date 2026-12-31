@@ -4,7 +4,7 @@ SITE='https://dudubike.com'
 WA='https://wa.me/84843008008'
 BIKE='du-du-bike-vinfast-evo-grand-lite.webp';LOGO='du-du-bike-logo.webp'
 FLEET='electric-motorbike-fleet-da-nang.webp';RIDE='riders-electric-motorbike-da-nang.webp'
-SHOPS=['120 Nguyễn Văn Thoại','14 Thạch Lam','67 Hà Bổng']
+SHOPS=['120 Nguyễn Văn Thoại','14 Thạch Lam','69A Hà Bổng']
 # Ho so Google Maps chinh chu: cid, so danh gia (kiem tra 31/12/2026), toa do
 MAP=[('11740925293668066298',485,16.0554006,108.2433099),('706416168767227213',148,16.0582667,108.2440038),('364959093866390289',79,16.0671408,108.2444529)]
 def embed(i,l): return f'https://www.google.com/maps/embed?origin=mfe&pb=!1m4!3m2!1m1!4s{MAP[i][0]}!6i17!3m1!1s{l}!5m1!1s{l}'
