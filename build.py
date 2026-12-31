@@ -68,6 +68,8 @@ def body(l,img,links,preview=False):
       *[{"@type":"AutoRental","@id":f"{SITE}/#shop{i+1}","name":f"Đu Đu Bike – {s}","url":SITE+t['url'],"image":SITE+"/wp-content/uploads/2026/04/thuexe1.jpg","telephone":"+84843008008","priceRange":"130,000–150,000 VND/day","address":{"@type":"PostalAddress","streetAddress":s,"addressLocality":"Đà Nẵng","addressCountry":"VN"},"hasMap":place(i),"geo":{"@type":"GeoCoordinates","latitude":MAP[i][2],"longitude":MAP[i][3]},"parentOrganization":{"@id":SITE+"/#org"},**({"openingHours":"Mo-Su 08:00-20:00"} if i==0 else {})} for i,s in enumerate(SHOPS)],
       {"@type":"FAQPage","inLanguage":l,"mainEntity":[{"@type":"Question","name":a,"acceptedAnswer":{"@type":"Answer","text":b}} for a,b in t['faq']]}]}]
     js={k:t[k] for k in('msg','soon','loc')}
+    alt=[('en',SITE+'/'),('vi',SITE+'/vi/'),('x-default',SITE+'/')]
+    head='' if preview else "<script>document.documentElement.lang="+json.dumps(l)+";for(const[l,u]of "+json.dumps(alt)+"){const a=document.createElement('link');a.rel='alternate';a.hreflang=l;a.href=u;document.head.append(a)}</script>"
     return f'''<div class="dd" lang="{l}"><style>{CSS}</style>
 <a class="skip" href="#top">{e(t['skip'])}</a>
 <header><div class="w"><a class="logo" href="{links[t['url']]}">{I(LOGO,'Đu Đu Bike',52,52,'')}<b>Đu Đu Bike</b></a><nav aria-label="Menu">{nav}</nav><a class="lang" href="{links[t['other']]}" hreflang="{lang}" lang="{lang}">{t['ol']}</a><a class="btn red" href="#book">{e(t['book'])}</a></div></header>
@@ -84,7 +86,7 @@ def body(l,img,links,preview=False):
 <footer><div class="w"><div><h2>{e(t['eh'])}</h2><p>{e(t['ep'])}</p><div class="acts"><a class="btn red" href="{WA}" target="_blank" rel="noopener">WhatsApp</a><a class="btn yel" href="https://zalo.me/0843008008" target="_blank" rel="noopener">Zalo</a></div></div><address><b>Đu Đu Bike</b><a href="tel:+84843008008">0843 008 008</a><a href="tel:+84966329777">0966 329 777</a><a href="mailto:thuexedudubike@gmail.com">thuexedudubike@gmail.com</a><a href="https://www.facebook.com/dudubikedanang">Facebook</a><span>{e(t['hours'])}</span></address><address><b>Đà Nẵng</b>{''.join(f'<a href="{e(go(i))}">{s}</a>' for i,s in enumerate(SHOPS))}</address></div></footer>
 <div class="bar"><a href="tel:+84843008008">{e(t['call'])}</a><a href="https://zalo.me/0843008008">Zalo</a><a href="{WA}">WhatsApp</a></div>
 <script type="application/ld+json">{json.dumps(ld[0],ensure_ascii=False)}</script>
-<script>{{const T={json.dumps(js,ensure_ascii=False)},$=i=>document.getElementById('dd-'+i),n=(i,m)=>Math.min(m,Math.max(1,parseInt($(i).value)||1));
+{head}<script>{{const T={json.dumps(js,ensure_ascii=False)},$=i=>document.getElementById('dd-'+i),n=(i,m)=>Math.min(m,Math.max(1,parseInt($(i).value)||1));
 const now=new Date();$('date').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
 const calc=()=>{{const d=n('days',90),b=n('bikes',30),r=d>6?130000:d>2?140000:150000,p=(d*b*r).toLocaleString(T.loc);$('total').textContent=p;$('long').hidden=d<17;
 const day=$('date').value.split('-').reverse().join('/')||T.soon;
