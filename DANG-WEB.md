@@ -8,3 +8,5 @@
 
 Dựng lại: `python3 posts.py && python3 build.py && python3 landing.py`
 Đường dẫn trùng ý trong kế hoạch (daily, weekly, long-term, electric-scooter-rental-da-nang, en) được gộp bằng 301 để các trang không tranh hạng nhau.
+
+Kiểm tra trước khi đăng: tốc độ tối đa 50 km/h; giá đầu trang từ 70.000 đồng một ngày (khi thuê tháng 2.100.000 đồng).

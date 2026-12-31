@@ -4,8 +4,8 @@ import json,html
 SITE='https://dudubike.com';DATE='2026-12-31T20:30:00'
 BASE=SITE+'/2026/12/31/'
 def u(s):return f'{BASE}{s}/'
-VI_CTA='<p><strong>Cần xe cho chuyến đi?</strong> Đu Đu Bike cho thuê VinFast Evo Grand Lite từ 130.000 đồng một ngày khi thuê từ 7 ngày, đổi pin miễn phí tại ba cơ sở, giao xe tận khách sạn miễn phí và không thu cọc. <a href="https://dudubike.com/vi/#price">Xem bảng giá</a> hoặc <a href="https://zalo.me/0843008008">nhắn Zalo 0843 008 008</a>.</p>'
-EN_CTA='<p><strong>Need a bike for the trip?</strong> Du Du Bike rents the VinFast Evo Grand Lite from 130,000 VND a day on rentals of 7 days or more, with free battery swaps, free hotel delivery and no deposit. <a href="https://dudubike.com/#price">See prices</a> or <a href="https://wa.me/84843008008">message us on WhatsApp</a>.</p>'
+VI_CTA='<p><strong>Cần xe cho chuyến đi?</strong> Đu Đu Bike cho thuê VinFast Evo Grand Lite từ 70.000 đồng một ngày khi thuê tháng, đổi pin miễn phí tại ba cơ sở, giao xe tận khách sạn miễn phí và không thu cọc. <a href="https://dudubike.com/vi/#price">Xem bảng giá</a> hoặc <a href="https://zalo.me/0843008008">nhắn Zalo 0843 008 008</a>.</p>'
+EN_CTA='<p><strong>Need a bike for the trip?</strong> Du Du Bike rents the VinFast Evo Grand Lite from 70,000 VND a day on monthly rentals, with free battery swaps, free hotel delivery and no deposit. <a href="https://dudubike.com/#price">See prices</a> or <a href="https://wa.me/84843008008">message us on WhatsApp</a>.</p>'
 P=[
 dict(lang='vi',slug='lich-trinh-da-nang-3-ngay-2-dem',title='Lịch trình Đà Nẵng 3 ngày 2 đêm bằng xe máy điện',
 desc='Lịch trình Đà Nẵng 3 ngày 2 đêm tự đi bằng xe máy điện: biển Mỹ Khê, Cầu Rồng, Ngũ Hành Sơn, Hội An. Có giá vé, giờ đi hợp lý và chỗ đổi pin.',
@@ -26,7 +26,7 @@ dict(lang='vi',slug='da-nang-di-hoi-an-bang-xe-may-dien',title='Đi Hội An t�
 desc='Đà Nẵng đi Hội An khoảng 30 km, đi xe máy điện được không? Hướng dẫn đường ven biển, cách tính pin, giờ cấm xe trong phố cổ và lưu ý khi về tối.',
 body='''<p><strong>Trả lời nhanh:</strong> đi được. Trung tâm Đà Nẵng cách phố cổ Hội An khoảng 25–35 km tùy điểm xuất phát, cả đi lẫn về khoảng 60 km. Xe đầy pin chạy được khoảng 90–100 km.</p>
 <h2>Đường đi đẹp nhất</h2>
-<p>Chọn đường ven biển: Võ Nguyên Giáp, nối sang Trường Sa rồi đi thẳng về phía Hội An. Đường rộng, dễ đi, và đi ngang khu Ngũ Hành Sơn nên ghé tham quan rất tiện. Bạn nên tính khoảng một tiếng đến một tiếng rưỡi, vì xe chạy tối đa 48 km/h và kiểu gì cũng có lúc muốn dừng chụp ảnh.</p>
+<p>Chọn đường ven biển: Võ Nguyên Giáp, nối sang Trường Sa rồi đi thẳng về phía Hội An. Đường rộng, dễ đi, và đi ngang khu Ngũ Hành Sơn nên ghé tham quan rất tiện. Bạn nên tính khoảng một tiếng đến một tiếng rưỡi, vì xe chạy tối đa 50 km/h và kiểu gì cũng có lúc muốn dừng chụp ảnh.</p>
 <h2>Tính pin sao cho chắc</h2>
 <ul><li>Xuất phát với pin từ 80%% trở lên. Chắc nhất là ghé đổi pin đầy trước khi đi, miễn phí.</li><li>Tới Hội An, nhìn lại mức pin. Lượt về cần ít nhất bằng lượt đi.</li><li>Chở hai người, ngược gió hoặc chạy hết tốc độ sẽ hao pin hơn.</li><li>Đu Đu Bike chưa có điểm đổi pin ở Hội An, nên bạn tính luôn cả đường về.</li></ul>
 <h2>Vào phố cổ có được chạy xe không?</h2>
@@ -79,7 +79,7 @@ dict(lang='en',slug='da-nang-to-hoi-an-by-scooter',title='Da Nang to Hoi An by E
 desc='Can you ride an electric motorbike from Da Nang to Hoi An? Yes. Here is the coastal route, how much battery you need, and where motorbikes are restricted.',
 body='''<p><strong>Short answer:</strong> yes. Hoi An is about 25–35 km from central Da Nang depending on where you start, so a round trip is roughly 60 km. A full battery takes you about 90–100 km.</p>
 <h2>The best route</h2>
-<p>Follow the coast: Vo Nguyen Giap Street, then Truong Sa Street, and straight on towards Hoi An. The road is wide and easy, and it passes the Marble Mountains, which make a good stop. Allow an hour to an hour and a half. The bike tops out at 48 km/h, and you will want to stop for photos.</p>
+<p>Follow the coast: Vo Nguyen Giap Street, then Truong Sa Street, and straight on towards Hoi An. The road is wide and easy, and it passes the Marble Mountains, which make a good stop. Allow an hour to an hour and a half. The bike tops out at 50 km/h, and you will want to stop for photos.</p>
 <h2>How much battery do you need?</h2>
 <ul><li>Leave with at least 80%%. A free swap to a full battery before you go is even better.</li><li>Check the level when you arrive. You need as much to get back as you used to get there.</li><li>Two riders, headwind and top speed all use more battery.</li><li>We do not have a swap point in Hoi An, so plan for the ride home.</li></ul>
 <h2>Can you ride into the Ancient Town?</h2>
@@ -96,7 +96,7 @@ body='''<p><strong>Short answer:</strong> it depends on the bike. Electric motor
 <ul><li><strong>Up to 4 kW and up to 50 km/h:</strong> no motorbike licence, minimum age 16.</li><li><strong>Above either limit:</strong> you need a licence, class A1 or higher.</li></ul>
 <p>Before you rent from anyone, ask for the bike's top speed and motor power. The shape tells you nothing. Two scooters that look the same can fall on different sides of the line.</p>
 <h2>What about the bikes at Du Du Bike?</h2>
-<p>We rent the VinFast Evo Grand Lite, with a top speed of 48 km/h. It does not need a motorbike licence, and that includes foreign visitors. You need to be 16 or older.</p>
+<p>We rent the VinFast Evo Grand Lite, with a top speed of 50 km/h. It does not need a motorbike licence, and that includes foreign visitors. You need to be 16 or older.</p>
 <h2>No licence does not mean no rules</h2>
 <ul><li>Wear a helmet, and so must your passenger.</li><li>Never ride after drinking alcohol.</li><li>Keep to the right and stop at red lights, even when others do not.</li><li>Keep a photo of your passport on your phone.</li></ul>
 <h2>Check your travel insurance</h2>
