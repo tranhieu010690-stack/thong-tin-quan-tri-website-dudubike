@@ -10,3 +10,9 @@ Dựng lại: `python3 posts.py && python3 build.py && python3 landing.py`
 Đường dẫn trùng ý trong kế hoạch (daily, weekly, long-term, electric-scooter-rental-da-nang, en) được gộp bằng 301 để các trang không tranh hạng nhau.
 
 Kiểm tra trước khi đăng: tốc độ tối đa 50 km/h; giá đầu trang từ 70.000 đồng một ngày (khi thuê tháng 2.100.000 đồng).
+
+## Trạng thái ngày 31/12/2026
+- Đã đăng: 14 trang, 7 bài; đã sửa bài 82 và bài 1; link `abc` tự chuyển hướng 301; `blocks/footer` đã bỏ khỏi sitemap.
+- Ngày giờ bài đăng dùng 13:00 vì WordPress đang chạy giờ UTC.
+- Chưa làm: `plugin/dudubike-seo` (hreflang từ máy chủ, 7 chuyển hướng còn lại) bị tường lửa hosting chặn khi tải lên; bộ nhớ đệm trang.
+- Bản sao lưu trước khi đăng: `backup/2026-12-31/`.
