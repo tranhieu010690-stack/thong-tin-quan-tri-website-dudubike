@@ -9,14 +9,14 @@ PRICE='''<table><thead><tr><th>Rental length</th><th>Price per day</th><th>Examp
 SHOP='<ul>'+''.join(f'<li><a href="{e(build.go(i))}">{s}</a>, phone {build.TEL[i]}</li>' for i,s in enumerate(build.SHOPS))+'</ul>'
 P=[
 dict(slug='scooter-rental-price',name='Rental prices',title='Scooter Rental Price in Da Nang: Daily, Weekly, Monthly',
- desc='Electric scooter rental price in Da Nang: 150,000 VND a day, 130,000 VND a day by the week, 2,100,000 VND a month. Battery swaps included.',
- h1='Scooter rental prices in Da Nang',lead='From 130,000 VND a day by the week, or 2,100,000 VND for a month. Battery swaps are free on every rental.',
+ desc='Electric scooter rental price in Da Nang: 150,000 VND a day, 130,000 VND a day by the week, 2,100,000 VND a month. No deposit.',
+ h1='Scooter rental prices in Da Nang',lead='From 130,000 VND a day by the week, or 2,100,000 VND for a month. No deposit, free battery swaps and free hotel delivery.',
  body=f'''<h2>Price list</h2>{PRICE}<p>Late return is 20,000 VND per hour. If your plans change, message us before the bike is due.</p>
 <h2 id="daily">Daily rental</h2><p>Best for a beach day or a quick look around the city. One day is 150,000 VND. From the third day the daily price drops to 140,000 VND for the whole rental.</p>
 <h2 id="weekly">Weekly rental</h2><p>Seven days costs 910,000 VND, only 70,000 VND more than six. A week gives you time for the beach, the Marble Mountains and a day in Hoi An.</p>
-<h2>What is included?</h2><ul><li>The VinFast Evo Grand Lite, with a top speed of 48 km/h</li><li>Free battery swaps at all three shops, so there is no fuel to pay for</li><li>Help on WhatsApp or Zalo from 08:00 to 20:00</li></ul>
+<h2>What is included?</h2><ul><li>The VinFast Evo Grand Lite, with a top speed of 48 km/h</li><li>Free battery swaps at all three shops, so there is no fuel to pay for</li><li>Free delivery to your hotel</li><li>Help on WhatsApp or Zalo from 08:00 to 20:00</li></ul><p>There is no deposit to pay.</p>
 <h2>How to compare cheap scooter rentals</h2><p>A low daily price can hide other costs. Before you choose any shop, ask about fuel, late fees, deposit and who pays for repairs. Take photos of the bike before you leave.</p>''',
- faq=[('How much is scooter rental in Da Nang?','At Du Du Bike, 150,000 VND a day for 1–2 days, 140,000 VND for 3–6 days and 130,000 VND from 7 days. A month is 2,100,000 VND.'),('Do I pay for charging?','No. Battery swaps are free at all three shops.')]),
+ faq=[('How much is scooter rental in Da Nang?','At Du Du Bike, 150,000 VND a day for 1–2 days, 140,000 VND for 3–6 days and 130,000 VND from 7 days. A month is 2,100,000 VND.'),('Is there a deposit?','No. You pay the rental price only.'),('Do I pay for charging?','No. Battery swaps are free at all three shops.')]),
 dict(slug='vinfast-scooter-rental',name='VinFast Evo Grand Lite',title='VinFast Electric Scooter Rental Da Nang | Evo Grand Lite',
  desc='Rent a VinFast Evo Grand Lite in Da Nang. 90–100 km per charge, 48 km/h top speed, free battery swaps at three shops near My Khe Beach.',
  h1='VinFast electric scooter rental in Da Nang',lead='One model, chosen for the city: the VinFast Evo Grand Lite. Quiet, light and simple to ride.',
@@ -26,14 +26,14 @@ dict(slug='vinfast-scooter-rental',name='VinFast Evo Grand Lite',title='VinFast 
 <h2>Electric or petrol?</h2><p>Electric wins in the city: no noise, no fuel stops and no hot exhaust next to your leg. For mountain roads such as Son Tra or the Hai Van Pass, this is not the right bike. Take a car or a tour instead.</p>
 <h2>Do you need a licence?</h2><p>Not for this model. Other electric scooters are faster or more powerful and do need one. Our <a href="{LIC}">licence guide</a> explains where the line is.</p>''',
  faq=[('Where can I swap the battery?','At 120 Nguyễn Văn Thoại, 14 Thạch Lam or 69A Hà Bổng. Swaps are free.'),('Can two people ride one bike?','Yes, with a helmet each. Expect less range than when riding alone.')]),
-dict(slug='hotel-delivery',name='Hotel delivery',title='Scooter Rental with Hotel Delivery in Da Nang | Du Du Bike',
- desc='Have an electric scooter brought to your hotel in Da Nang. Send your hotel name, date and time on WhatsApp and we confirm before you book.',
- h1='Scooter delivery to your hotel in Da Nang',lead='Tell us where you are staying and when you want to ride. We confirm the time and any delivery cost before you book.',
+dict(slug='hotel-delivery',name='Hotel delivery',title='Free Hotel Delivery Scooter Rental Da Nang | No Deposit',
+ desc='Electric scooter rental with free hotel delivery in Da Nang and no deposit. Send your hotel, date and time on WhatsApp and we confirm the time.',
+ h1='Free scooter delivery to your hotel in Da Nang',lead='Tell us where you are staying and when you want to ride. Delivery is free and there is no deposit.',
  body='''<h2>What to send us</h2><ul><li>Hotel name and address, or a Google Maps pin</li><li>Date and time you want the bike</li><li>How many bikes and for how many days</li><li>A name and a WhatsApp or Zalo number</li></ul>
 <h2>At the handover</h2><ol><li>Check the bike together and take a few photos of it.</li><li>We photograph your passport or ID. The original stays with you.</li><li>We show you how to start, brake and read the battery level.</li><li>Take a short test ride before we leave.</li></ol>
-<h2>Do you need a deposit?</h2><p>We never keep your passport. Ask us to confirm the deposit terms for your dates when you book, so there are no surprises at the door.</p>
+<h2>No deposit scooter rental</h2><p>We do not take a cash deposit and we do not keep your passport. You pay the rental price and that is it.</p>
 <h2>Staying close to a shop?</h2><p>If your hotel is around My Khe Beach or An Thuong, walking over is often quicker than waiting. See <a href="https://dudubike.com/#shops">all three shops on the map</a>.</p>''',
- faq=[('How do I book delivery?','Message us on WhatsApp with your hotel, date and time. We reply between 08:00 and 20:00.'),('Can you collect the bike too?','Ask when you book. We will confirm whether pick-up at your hotel is possible for your return time.')]),
+ faq=[('How much is delivery?','It is free.'),('How do I book delivery?','Message us on WhatsApp with your hotel, date and time. We reply between 08:00 and 20:00.'),('Can you collect the bike too?','Ask when you book. We will confirm whether pick-up at your hotel is possible for your return time.')]),
 dict(slug='monthly-rental',name='Monthly and long-term rental',title='Monthly Scooter Rental Da Nang | Long-Term from 2.1M VND',
  desc='Long-term electric scooter rental in Da Nang for 2,100,000 VND a month, about 70,000 VND a day, with free battery swaps. For remote workers and long stays.',
  h1='Monthly scooter rental in Da Nang',lead='2,100,000 VND a month, about 70,000 VND a day, with free battery swaps the whole time.',
@@ -65,7 +65,7 @@ dict(slug='scooter-rental-ngu-hanh-son',name='To the Marble Mountains',title='Mo
 <h2>Tickets</h2><table><tbody><tr><th>Thủy Sơn, the main mountain</th><td>40,000 VND</td></tr><tr><th>Lift, one way</th><td>15,000 VND</td></tr><tr><th>Âm Phủ Cave</th><td>20,000 VND</td></tr></tbody></table><p>Adult prices published in 2026. The lift only takes you part of the way, so expect stairs.</p>
 <h2>Make a day of it</h2><p>Go to the mountains first while it is cool, have lunch, then continue to Hoi An in the afternoon. Check our <a href="{HOIAN}">Da Nang to Hoi An guide</a> for battery planning.</p>
 <h2>Parking</h2><p>People near the entrance may wave you into a shop to park. Look for the official parking, or agree on the price first.</p>
-<h2>Staying in Ngu Hanh Son?</h2><p>Ask us about {A('hotel-delivery','delivery to your hotel')}. Remember that battery swaps are at our three shops near My Khe.</p>''',
+<h2>Staying in Ngu Hanh Son?</h2><p>We offer {A('hotel-delivery','free delivery to your hotel')}. Remember that battery swaps are at our three shops near My Khe.</p>''',
  faq=[('Is one battery enough for the Marble Mountains?','Yes. A full battery covers about 90–100 km.'),('Do you have a shop in Ngu Hanh Son?','No. The closest is 120 Nguyễn Văn Thoại.')]),
 dict(slug='how-to-rent-a-scooter-da-nang',name='How to rent and ride safely',title='How to Rent a Scooter in Da Nang: Guide for Tourists',
  desc='How tourists rent a scooter in Da Nang: documents, licence rules, what to check on the bike, and how to ride safely in local traffic.',
@@ -74,7 +74,7 @@ dict(slug='how-to-rent-a-scooter-da-nang',name='How to rent and ride safely',tit
 <h2>Five checks at pick-up</h2><ol><li>Both brakes grip.</li><li>Front light, brake light and indicators work.</li><li>Tyres look good and are not soft.</li><li>The battery or fuel level is what you were told.</li><li>You have photos of every existing scratch.</li></ol>
 <h2>Is it safe to ride a scooter in Da Nang?</h2><p>The streets are wide by Vietnamese standards, but any scooter carries risk, more so if you have never ridden one. If you cannot ride, learn somewhere quiet or take a taxi. There is no shame in it.</p>
 <ul><li>Keep right and hold a steady speed.</li><li>Look both ways at green lights too.</li><li>Leave space around trucks and buses.</li><li>Slow down in rain, above all on painted lines.</li></ul>
-<h2>Renting with us</h2><p>Choose your dates in the <a href="{S}/#book">price calculator</a> and send them on WhatsApp. Pick up at one of three shops or ask about {A('hotel-delivery','hotel delivery')}.</p>{SHOP}''',
+<h2>Renting with us</h2><p>Choose your dates in the <a href="{S}/#book">price calculator</a> and send them on WhatsApp. Pick up at one of three shops or get {A('hotel-delivery','free hotel delivery')}. There is no deposit.</p>{SHOP}''',
  faq=[('Can tourists rent electric scooters in Vietnam?','Yes. Bikes up to 4 kW and 50 km/h do not need a motorbike licence, and riders must be at least 16. Faster or stronger bikes do need one.'),('What documents do I need at Du Du Bike?','Your passport or ID, which we photograph and hand straight back.'),('Where can I rent an electric scooter in Da Nang?','Du Du Bike has shops at 120 Nguyễn Văn Thoại, 14 Thạch Lam and 69A Hà Bổng.')]),
 dict(slug='da-nang-travel-guide',name='Da Nang travel guide',title='Da Nang Travel Guide by Scooter | Du Du Bike',
  desc='Da Nang by scooter: what to see near the beach, in the city and along the coast, which roads to avoid, and guides for three days or a Hoi An trip.',

@@ -4,8 +4,8 @@ import json,html
 SITE='https://dudubike.com';DATE='2026-12-31T20:30:00'
 BASE=SITE+'/2026/12/31/'
 def u(s):return f'{BASE}{s}/'
-VI_CTA='<p><strong>Cần xe cho chuyến đi?</strong> Đu Đu Bike cho thuê VinFast Evo Grand Lite từ 130.000 đồng một ngày khi thuê từ 7 ngày, đổi pin miễn phí tại ba cơ sở. <a href="https://dudubike.com/vi/#price">Xem bảng giá</a> hoặc <a href="https://zalo.me/0843008008">nhắn Zalo 0843 008 008</a>.</p>'
-EN_CTA='<p><strong>Need a bike for the trip?</strong> Du Du Bike rents the VinFast Evo Grand Lite from 130,000 VND a day on rentals of 7 days or more, with free battery swaps at three shops. <a href="https://dudubike.com/#price">See prices</a> or <a href="https://wa.me/84843008008">message us on WhatsApp</a>.</p>'
+VI_CTA='<p><strong>Cần xe cho chuyến đi?</strong> Đu Đu Bike cho thuê VinFast Evo Grand Lite từ 130.000 đồng một ngày khi thuê từ 7 ngày, đổi pin miễn phí tại ba cơ sở, giao xe tận khách sạn miễn phí và không thu cọc. <a href="https://dudubike.com/vi/#price">Xem bảng giá</a> hoặc <a href="https://zalo.me/0843008008">nhắn Zalo 0843 008 008</a>.</p>'
+EN_CTA='<p><strong>Need a bike for the trip?</strong> Du Du Bike rents the VinFast Evo Grand Lite from 130,000 VND a day on rentals of 7 days or more, with free battery swaps, free hotel delivery and no deposit. <a href="https://dudubike.com/#price">See prices</a> or <a href="https://wa.me/84843008008">message us on WhatsApp</a>.</p>'
 P=[
 dict(lang='vi',slug='lich-trinh-da-nang-3-ngay-2-dem',title='Lịch trình Đà Nẵng 3 ngày 2 đêm bằng xe máy điện',
 desc='Lịch trình Đà Nẵng 3 ngày 2 đêm tự đi bằng xe máy điện: biển Mỹ Khê, Cầu Rồng, Ngũ Hành Sơn, Hội An. Có giá vé, giờ đi hợp lý và chỗ đổi pin.',
